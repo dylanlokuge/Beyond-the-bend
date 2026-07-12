@@ -1,4 +1,11 @@
 (function () {
+  const status = new URLSearchParams(window.location.search).get("status");
+  const formStatus = document.querySelector("#form-status");
+  if (status && formStatus) {
+    formStatus.textContent = status;
+    window.history.replaceState({}, "", `${window.location.pathname}${window.location.hash}`);
+  }
+
   const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
   if (motionQuery.matches) {
     document.querySelectorAll(".reveal").forEach((element) => element.classList.add("is-visible"));
