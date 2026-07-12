@@ -105,15 +105,15 @@ a {
   text-transform: uppercase;
   animation: living-mark 7s ease-in-out infinite;
 }
-image[src="Hirikatu-oya.jpeg] {
-  width: 300%;
-  height: 100%;
+.img-Hike {
+  width: 600px;
+  height: 400px;
   object-fit: cover;
 }
 
-{
-  width: 100%;
-  height: 100%;
+.img-Hirikatu {
+  width: 200px;
+  height: 150px;
   object-fit: cover;
 }
 
