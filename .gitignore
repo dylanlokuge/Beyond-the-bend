@@ -33,3 +33,9 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### Node ###
+node_modules/
+
+# Local Netlify folder
+.netlify
